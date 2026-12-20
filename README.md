@@ -28,6 +28,15 @@
 
 ---
 
+**My main project · OmniAI** (working name)
+
+I’m building a Windows AI assistant for solo developers. It turns a project brief into a plan, helps edit files and lets me review or undo changes. I built automatic model routing with a safeguard that stops retries after a tool makes a change.
+
+Python · Streamlit · SQLite · Git · 172 tests passing<br>
+In development · Source private
+
+---
+
 ## Contents
 
 - [About Me](#about-me)
