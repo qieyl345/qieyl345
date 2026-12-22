@@ -1,74 +1,42 @@
-<div align="center">
+# Aqil Imran Bin Norhidzam
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=220&section=header&text=Aqil%20Imran&fontSize=65&fontAlignY=35&desc=Computer%20Science%20%7C%20Full%20Stack%20%7C%20IT%20Infrastructure%20%7C%20AppSec&descAlignY=60&descSize=18)
+Computer Science Graduate · Ipoh, Perak, Malaysia
 
-<div align="center">
+[LinkedIn](https://www.linkedin.com/in/aqil-imran-bin-norhidzam-05b010280/) · [Email](mailto:aqilimrannorhidzam@gmail.com) · [GitHub repositories](https://github.com/qieyl345?tab=repositories)
 
-[![I leave a star](https://img.shields.io/badge/Click-Leave_a_Star-yellow?style=for-the-badge&logo=github&logoColor=black)](https://github.com/qieyl345/qieyl345)
-
-</div>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&multiline=true&width=680&height=160&lines=Building+scalable+web+solutions;Real-time+data+visualization+%26+analytics;IT+infrastructure+%26+enterprise+operations;Application+security+%26+code+auditing;Always+learning%2C+always+shipping)](https://github.com/qieyl345)
-
-<br>
-
-![Profile Views](https://api.visitorbadge.io/api/visitors?path=qieyl345&label=PROFILE%20VIEWS&labelColor=%231a1b27&countColor=%2370a5fd&style=for-the-badge)
-&nbsp;&nbsp;
-[![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C7B7?style=for-the-badge&logo=github&logoColor=white)](#lets-connect)
-&nbsp;&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aqil-imran-bin-norhidzam-05b010280/)
-&nbsp;&nbsp;
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-AppSec_Research-red?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com)
-&nbsp;&nbsp;
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aqilimrannorhidzam@gmail.com)
-
-</div>
-
-<br>
+[Current Projects](#what-im-working-on) · [Selected Projects](#selected-projects) · [Bachelor's Final Year Project](#bachelors-final-year-project) · [Experience](#professional-experience) · [Education](#education--academic-honors)
 
 ---
 
-**My main project · OmniAI** (working name)
+## What I'm Working On
 
-I’m building a Windows AI assistant for solo developers. It turns a project brief into a plan, helps edit files and lets me review or undo changes. I built automatic model routing with a safeguard that stops retries after a tool makes a change.
+### OmniAI (working name)
 
-Python · Streamlit · SQLite · Git · 172 tests passing<br>
-In development · Source private
+A Windows AI assistant for solo developers that turns a project brief into a plan, helps edit files, and supports reviewing or undoing changes. It includes automatic model routing and a safeguard that stops retries after a tool changes files.
 
----
+**Python · Streamlit · SQLite · Git · 172 tests passing** · In development; source private.
 
-## Contents
+### [DataJejak](https://github.com/qieyl345/DataJejak)
 
-- [About Me](#about-me)
-- [What I'm Working On](#what-im-working-on)
-- [Featured Projects & Research](#featured-projects--research)
-- [Technology Arsenal](#categorized-technology-arsenal)
-- [Professional Experience](#professional-experience)
-- [Education & Academic Honors](#education--academic-honors)
-- [Security Research & Auditing Workflows](#security-research-workflows)
-- [Currently Learning](#currently-learning)
-- [2027 Engineering Roadmap](#roadmap-2027)
-- [Quick Stats](#quick-stats)
-- [GitHub Profile Trophy](#github-profile-trophy)
-- [Dynamic Metrics & Analytics](#dynamic-metrics--analytics)
-- [Recent Activity](#recent-activity)
-- [Let's Connect](#lets-connect)
+A data collection and comparison platform for official Malaysian statistics. It validates DOSM datasets before storing snapshots, tracks revisions and historical changes, and includes a Next.js interface for dataset exploration and comparisons. The official-data interface remains unconfigured pending a read-only snapshot service.
+
+**Python · TypeScript · Next.js · SQLite · PostgreSQL** · Private repository; no public deployment.
 
 ---
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30" alt=""> About Me
+## About Me
 
 ```yaml
 name: Aqil Imran Bin Norhidzam
-title: Computer Science Student | IT Infrastructure Specialist | Full Stack Developer
+title: Computer Science Graduate | IT Infrastructure Specialist | Full Stack Developer
 located_in: Ipoh, Perak, Malaysia 🇲🇾
 timezone: UTC+8
 
 education:
   degree: Bachelor of Computer Science (Hons)
   institution: Universiti Teknologi MARA (UiTM)
-  expected_graduation: April-2027
-  current_cgpa: 3.50
+  status: Graduated
+  cgpa: 3.50
   achievements:
     - "Dean's List Sem 4 2024/25 — GPA 3.55"
     - "Dean's List Sem 5 2024/25 — GPA 3.50"
@@ -77,41 +45,17 @@ education:
 professional_narrative:
   infrastructure: "Enterprise workstation migration (23 machines, zero data loss), network diagnostics, PA systems"
   security_research: "OWASP Top 10 auditing, SAST scanning (Semgrep, CodeQL, TruffleHog), mobile vulnerability frameworks"
-  core_engineering: "Full stack architectures, real-time sync, digital image processing & mathematical computing"
+  core_engineering: "Full-stack applications, data collection and validation, real-time sync, and interactive dashboards"
 
 open_to: "Full Stack • IT Support Technical and Infrastructure •"
 
 ```
 
-<div align="center">
-
-[![Read the Code](https://img.shields.io/badge/Read_The_Code-Make_a_Pull_Request-blue?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qieyl345?tab=repositories)
-
-</div>
-
-<br>
-
 ---
 
-## What I'm Working On
+## Selected Projects
 
-<div align="center">
-
-[![mycost-tracker](https://img.shields.io/badge/MyCost-Tracker-70A5FD?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/qieyl345/MyCost-Tracker)
-[![aethergrid-logistics-os](https://img.shields.io/badge/AetherGrid-Logistics_OS-00A98F?style=for-the-badge&logo=googleearth&logoColor=white)](https://github.com/qieyl345/aethergrid-logistics-os)
-[![book-e-marketplace](https://img.shields.io/badge/Book_E-Marketplace-F3B929?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm)
-[![ongoing-exploration](https://img.shields.io/badge/Exploring-AWS_Cloud-A340F4?style=for-the-badge&logo=amazon-aws&logoColor=white)](#roadmap-2027)
-[![security-reading](https://img.shields.io/badge/Reading-OWASP_Top_10/2021-000000?style=for-the-badge&logo=owasp&logoColor=white)](#security-research-workflows)
-
-</div>
-
-<br>
-
----
-
-## <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="30" alt=""> Featured Projects & Research
-
-### 1. 📊 **MyCost Tracker** — Malaysian Cost-of-Living Dashboard
+### 📊 MyCost Tracker — Malaysian Cost-of-Living Dashboard
 
 > A student-focused Next.js dashboard that visualizes official Malaysian CPI and fuel-price data, with state comparisons, CSV export, and a locally saved budget planner.
 
@@ -130,7 +74,7 @@ open_to: "Full Stack • IT Support Technical and Infrastructure •"
 
 <br>
 
-### 2. 🌐 **AetherGrid Logistics OS** — Supply-Chain Operations Dashboard
+### 🌐 AetherGrid Logistics OS — Supply-Chain Operations Dashboard
 
 > An interactive logistics operations dashboard for exploring shipment workflows, route utilization, warehouse activity, and risk scenarios. Operational records are simulated demo data; the weather panel uses live Open-Meteo model data.
 
@@ -147,9 +91,13 @@ open_to: "Full Stack • IT Support Technical and Infrastructure •"
 
 <br>
 
-### 3. 📚 **Book E-Marketplace** — Bachelor's Final Year Project (FYP)
+---
 
-> A production-ready **C2C e-commerce platform** for academic resource trading between UiTM students, featuring real-time database synchronization and interactive analytics dashboards.
+## Bachelor's Final Year Project
+
+### 📚 Book E-Marketplace
+
+> A completed Bachelor's final year project: a **C2C e-commerce platform** for academic resource trading between UiTM students, featuring real-time database synchronization and interactive analytics dashboards.
 
 <br>
 
@@ -165,11 +113,9 @@ open_to: "Full Stack • IT Support Technical and Infrastructure •"
 
 <br>
 
-<br>
-
 ---
 
-## <img src="https://media.giphy.com/media/XIqCQx02E1U9W/giphy.gif" width="30" alt=""> Professional Experience
+## Professional Experience
 
 ### 🏢 **Industrial Trainee — IT Unit (Hardware & Infrastructure)**
 
@@ -199,7 +145,7 @@ open_to: "Full Stack • IT Support Technical and Infrastructure •"
 ### Bachelor of Computer Science (Hons)
 
 **Universiti Teknologi MARA (UiTM)** — College of Computing, Informatics & Mathematics<br>
-📅 Expected Graduation: **April 2027** · 📈 Current CGPA: **3.50**
+**Status:** Graduated · **CGPA:** 3.50
 
 #### 🏅 Dean's List Recognitions
 
@@ -219,7 +165,7 @@ open_to: "Full Stack • IT Support Technical and Infrastructure •"
 
 ---
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="30" alt=""> Categorized Technology Arsenal
+## Categorized Technology Arsenal
 
 <div align="center">
 
@@ -356,7 +302,7 @@ Expanding capabilities in modern full-stack development, cloud pipelines, and ap
 
 <br>
 
-🎯 **Target Milestone:** Deliver 3+ production-grade web applications with automated CI/CD security scanning before 2027 graduation.
+🎯 **Focus:** Keep building reliable web applications with automated testing and security checks.
 
 </div>
 
@@ -380,8 +326,6 @@ Expanding capabilities in modern full-stack development, cloud pipelines, and ap
 - [ ] **Technical Writing** — Publish 3+ technical breakdowns on application security and full-stack performance
 - [ ] **Industry Certification** — Complete AWS Solutions Architect or security practitioner certification
 
-**Timeline:** Complete all objectives prior to **April-2027 graduation** ✨
-
 </div>
 
 <br>
@@ -394,7 +338,7 @@ Expanding capabilities in modern full-stack development, cloud pipelines, and ap
 
 - 🎓 **3.50 CGPA** with 3 consecutive Dean's List honors (Peak: **3.87 GPA**)
 - 🛡️ **AppSec & Infrastructure Focus**: SAST code reviews, OWASP Top 10, Windows Server & enterprise migration
-- 📦 **4+ Public Repositories** showcasing full-stack platforms, algorithms, and systems engineering
+- 📦 **3 Public Project Repositories** showcasing data applications, dashboards, and e-commerce
 - 🏆 **100% QA Pass Rate** on final year project across 22 comprehensive test suites
 - ⚡ **Proven Zero Data Loss Record**: Deployed and migrated 23 workstations in enterprise environments
 - 🇲🇾 **Available for Opportunities**: Open to on-site and hybrid software / infrastructure / security roles in Malaysia
@@ -430,7 +374,7 @@ Expanding capabilities in modern full-stack development, cloud pipelines, and ap
 
 <a id="lets-connect"></a>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt=""> Let's Connect
+## Let's Connect
 
 <div align="center">
 
