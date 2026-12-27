@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222" role="img" aria-labelledby="title desc">
+  <title id="title">OmniAI offline evaluation, Phase 1</title>
+  <desc id="desc">With simulated providers, passing scenarios increased from 11 to 20 out of 20 and passing acceptance checks from 98 to 110 out of 110. All 241 automated tests passed.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="0.45">
+      <stop stop-color="#17213a"/>
+      <stop offset="1" stop-color="#101929"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#94accb" opacity="0.17"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="222" rx="18" fill="url(#surface)"/>
+  <path fill="url(#dots)" d="M664 8h285v204H664z"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(32 23)" fill="none" stroke="#6ce6cb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m0 4 7 7-7 7M13 18h10"/>
+    </g>
+    <text x="67" y="42" fill="#f5f9ff" font-size="21" font-weight="600">OmniAI</text>
+    <text x="163" y="42" fill="#b7c7e2" font-size="19">Offline evaluation</text>
+    <text x="925" y="41" fill="#82ead6" text-anchor="end" font-size="16" font-weight="600" letter-spacing="2">PHASE 1</text>
+    <path d="M32 63H928M315 86v104m335-104v104" stroke="#435370" stroke-opacity=".82"/>
+    <g font-size="20" fill="#c5d2e9">
+      <text x="34" y="102">Scenarios passed</text>
+      <text x="350" y="102">Acceptance checks</text>
+      <text x="685" y="102">Automated tests</text>
+    </g>
+    <g font-size="44" font-weight="700" fill="#f6f9ff">
+      <text x="32" y="153">20<tspan font-size="28" font-weight="400" fill="#91accd"> / 20</tspan></text>
+      <text x="348" y="153">110<tspan font-size="28" font-weight="400" fill="#91accd"> / 110</tspan></text>
+      <text x="683" y="153">241</text>
+    </g>
+    <g fill="#80e9d6" font-size="19">
+      <text x="34" y="188">11 in Phase 0</text>
+      <text x="350" y="188">98 in Phase 0</text>
+      <text x="685" y="188">All passed</text>
+    </g>
+    <g fill="none" stroke="#60d8c1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="882" cy="143" r="25" fill="#15353d"/>
+      <path d="m871 143 8 8 15-17"/>
+    </g>
+  </g>
+</svg>
