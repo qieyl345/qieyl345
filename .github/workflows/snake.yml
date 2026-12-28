@@ -1,35 +1,44 @@
-name: Generate Snake
+name: Refresh profile activity
+
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 2 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/snake.yml
+      - .github/activity.py
+
+concurrency:
+  group: profile-activity
+
 jobs:
-  build:
+  refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Render both contribution grids
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
-          fetch-depth: 0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-      - uses: Platane/snk@v3
-        id: snake
-        with:
-          github_user_name: qieyl345
-          repository_name: ${{ github.repository }}
-          svg_width: 1200
-          svg_height: 300
-          output: |
-            snake.svg
-            github-snake-dark.svg?palette=github-dark
-            github-snake-white.svg?palette=github-light
-      - name: Commit files
-        if: hashFiles('*.svg') != ''
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/contributions-light.svg?color_snake=#ad2e67&color_dots=#e5ebf4,#aaebdc,#51c4b3,#1e9489,#076960
+            profile/contributions-dark.svg?palette=github-dark&color_snake=#ff91b5&color_dots=#202944,#255d64,#29988e,#54cbb7,#82f6d3
+      - name: Check the grids and count the last 28 complete days
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/activity.py
+      - name: Publish only validated profile images
         run: |
+          git add -- profile/activity.svg profile/contributions-light.svg profile/contributions-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git diff --quiet && git diff --staged && git diff --exit-code || exit 0
-          git add snake.svg github-snake-dark.svg github-snake-white.svg || true
-          git commit -m "$(date +'%Y-%m-%d') update snake animation" || echo "No new changes to commit"
-          git push origin main
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile activity charts"
+          git pull --rebase origin main
+          git push origin HEAD:main
