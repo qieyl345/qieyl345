@@ -1,84 +1,119 @@
-[![Aqil Imran · Ipoh, Malaysia. A train passes the clock tower as a tree bursts into bloom. Open my interactive portfolio.](./profile/ipoh-in-bloom.svg)](https://qieyl345.github.io/qieyl345/)
+<p><a name="start"></a><a href="#projects"><picture>
+  <source media="(max-width: 640px)" srcset="./profile/ipoh-mobile.svg">
+  <img width="100%" src="./profile/ipoh-in-bloom.svg" alt="Aqil Imran · Ipoh, Malaysia · Building OmniAI. Jump to projects.">
+</picture></a></p>
 
 <p align="center">
-  <strong><a href="https://qieyl345.github.io/qieyl345/">Explore my interactive portfolio ↗</a></strong>
-  &nbsp; · &nbsp; <a href="https://qieyl345.github.io/qieyl345/#journey">Grow the tree 🌸</a>
-  &nbsp; · &nbsp; <a href="https://qieyl345.github.io/qieyl345/#projects">Try five demos</a>
+  I’m <strong>Aqil Imran</strong>, a UiTM Computer Science graduate. I build web apps and developer tools.<br>
+  I’m building OmniAI and have hands-on IT support experience.<br>
+  I’m open to <strong>junior software development</strong> or <strong>IT support</strong> roles.
 </p>
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy_s.gif">
-  <img align="right" width="72" alt="A little black cat" src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif">
-</picture>
+<p align="center">
+  <a href="mailto:aqilimrannorhidzam@gmail.com"><img src="./profile/email.svg" width="110" alt="Email Aqil"></a>&nbsp;<a href="https://www.linkedin.com/in/aqil-imran-bin-norhidzam-05b010280/"><img src="./profile/linkedin.svg" width="110" alt="LinkedIn"></a>
+  <a href="#experience"><img src="./profile/resume.svg" width="110" alt="Read my résumé on this profile"></a>&nbsp;<a href="https://qieyl345.github.io/qieyl345/#projects"><img src="./profile/demos.svg" width="110" alt="Try all five interactive project demos"></a>
+</p>
 
-I’m **Aqil Imran Bin Norhidzam**, a Computer Science graduate from UiTM based in Ipoh, Malaysia. I build developer tools and web apps, and I’m looking for junior software development or IT support roles.
+<p align="center">
+  <a href="#projects">Projects</a> ·
+  <a href="#skills">Skills</a> ·
+  <a href="#activity">Stats</a> ·
+  <a href="#after-hours">Extras</a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/aqil-imran-bin-norhidzam-05b010280/) · [Email me](mailto:aqilimrannorhidzam@gmail.com) · [Browse my repositories](https://github.com/qieyl345?tab=repositories)
+## Projects
 
-## OmniAI
+<p><a href="https://qieyl345.github.io/qieyl345/#omniai"><picture>
+  <source media="(max-width: 640px)" srcset="./profile/omni-mobile.svg">
+  <img width="100%" src="./profile/omni.svg" alt="OmniAI · Windows coding assistant. Phase 1 offline results improved from 11 to 20 of 20 scenarios and 98 to 110 of 110 checks. All 241 automated tests passed. Open the sample review.">
+</picture></a></p>
 
-**A Windows coding assistant for solo developers** · Python, Streamlit, SQLite and Git · Private, in development
-
-I’m building OmniAI to plan code changes, review diffs and choose which edits to apply.
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/XIqCQx02E1U9W/giphy_s.gif">
-  <img align="right" width="136" alt="Kermit typing furiously" src="https://media.giphy.com/media/XIqCQx02E1U9W/giphy.gif">
-</picture>
-
-> “OmniAI, update this file for me.”<br>
-> *Me two seconds later, editing the same file.*
-
-In review mode, OmniAI checks the file again before saving. If I’ve already changed it, OmniAI blocks the outdated edit. After an interruption, I can check what changed before retrying the task.
-
-**[▶ Replay the edit conflict](https://qieyl345.github.io/qieyl345/#omniai)**
-
-![OmniAI Phase 1 offline results. Scenarios passed rose from 11 to 20 out of 20, acceptance checks from 98 to 110 out of 110, and all 241 automated tests passed.](./profile/omniai-evaluation.svg)
-
-In Phase 1, **241 automated tests passed**. The offline evaluation ran **20 scenarios twice** using scripted model responses and temporary workspaces. Both runs passed all 110 checks, covering file edits, task recovery and model routing.
-
-## Public projects
-
-### [UiTM Book e-Marketplace](https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm)
-
-My final-year project lets students and staff find used textbooks by subject code, negotiate prices in real time and track returns during a seven-day warranty. I built eight Chart.js views for administrators and documented [54 test cases](https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm/blob/main/file_md/documentation/Chapter5.md?plain=1#L25-L203).
-
-**JavaScript, Firebase Authentication, Realtime Database, Chart.js** · [Replay the RM8 bug](https://qieyl345.github.io/qieyl345/#marketplace)
+My private Windows coding assistant **OmniAI** lets me review proposed edits before saving.
 
 <details>
-<summary>Why did RM5 in commission show up as RM8?</summary>
+<summary><strong>What if I edit the same file while OmniAI is working?</strong></summary>
 
-In a regression test, RM5 in earned commission and RM3 from a failed payment appeared as RM8. I [corrected the calculation](https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm/commit/5c87e82c47690dca75c2609bf4c5ef97c9e3d328) so the dashboard reports RM5 and keeps both attempts in the transaction history. [Eleven automated tests](https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm/blob/main/tests/admin-revenue.test.js) cover the charts, exports and reports.
+| Stage | Review mode in <code>theme.py</code> |
+| --- | --- |
+| Plan | OmniAI reads `light` and proposes `auto`. |
+| Conflict | I save `night` before accepting the proposal. |
+| Result | OmniAI checks the file again, blocks the stale edit and keeps `night`. |
 
-The [earlier marketplace demo](https://uitmbookmarketplace.pages.dev/pages/login) requires a UiTM sign-in and uses simulated payments.
+In Phase 1, **241 automated tests passed**. I ran 20 offline scenarios twice with scripted model replies and disposable workspaces. Both runs passed all 110 checks covering edits, task recovery and routing. Live model quality is a separate question.
+
+[Replay the review with sample data ↗](https://qieyl345.github.io/qieyl345/#omniai)
 
 </details>
 
-### [MyCost Tracker](https://github.com/qieyl345/MyCost-Tracker)
+<p><a href="https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm"><picture>
+  <source media="(max-width: 640px)" srcset="./profile/book-mobile.svg">
+  <img width="100%" src="./profile/book.svg" alt="UiTM Book e-Marketplace · Final-year project · JavaScript, Firebase and Chart.js · Open the repository">
+</picture></a></p>
 
-I built a dashboard that compares national and state consumer price indices with weekly fuel prices from three Malaysian public datasets. If one feed fails, the others still load. The dashboard flags cached data that may be out of date.
+I built subject-code search, real-time offers, seven-day returns and **eight admin charts**.
 
-**TypeScript, Next.js, React, Recharts, Vitest** · [Simulate an outage](https://qieyl345.github.io/qieyl345/#mycost) · [Dashboard preview](https://github.com/qieyl345/MyCost-Tracker/blob/main/docs/screenshots/dashboard.png) · [13 tests passed in CI](https://github.com/qieyl345/MyCost-Tracker/actions/runs/45282136038/job/138069042659)
+<details>
+<summary><strong>Why did RM5 in commission show up as RM8?</strong></summary>
 
-### [AetherGrid Logistics OS](https://github.com/qieyl345/aethergrid-logistics-os)
+In my regression test, a simulated RM3 payment failed. The report added it to RM5 in earned commission. I changed the calculation to count completed payments while keeping both attempts in the history.
 
-Search **524 simulated shipments**, inspect routes and export filtered results to CSV. I built a weather panel that fetches readings for **10 hubs** in one Open-Meteo request and distinguishes a genuine 0°C reading from missing data.
+I documented [54 functional and access-control cases](https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm/blob/main/file_md/documentation/Chapter5.md?plain=1#L25-L203). A separate set of [11 automated regression tests](https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm/blob/main/tests/admin-revenue.test.js) checks charts, exports and reports.
 
-**HTML, CSS, JavaScript, GitHub Pages** · [Launch the dashboard](https://qieyl345.github.io/aethergrid-logistics-os/) · [Try the weather example](https://qieyl345.github.io/qieyl345/#aethergrid) · [Validation fix](https://github.com/qieyl345/aethergrid-logistics-os/commit/8f65a9036f7ffe660c9936aeb1b369bdbe08be01)
+[Source](https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm) · [Reporting fix](https://github.com/qieyl345/Web-Based_Book_E-Marketplace_with_Data_Visualization_for_Uitm/commit/5c87e82c47690dca75c2609bf4c5ef97c9e3d328) · [Replay the fix ↗](https://qieyl345.github.io/qieyl345/#marketplace)
 
-### [DataJejak](https://github.com/qieyl345/DataJejak)
+</details>
 
-What changed between two releases of the same Malaysian statistics? DataJejak validates monthly data, saves snapshots and compares revisions across **three datasets** covering trade, labour and industrial production.
+<p><a href="https://github.com/qieyl345/MyCost-Tracker"><picture>
+  <source media="(max-width: 640px)" srcset="./profile/cost-mobile.svg">
+  <img width="100%" src="./profile/cost.svg" alt="MyCost Tracker · Malaysian prices · TypeScript, Next.js and Vitest · Open the repository">
+</picture></a></p>
 
-**Python, SQLite, Next.js, OpenDOSM** · [Compare two snapshots](https://qieyl345.github.io/qieyl345/#datajejak) · [Collection history](https://github.com/qieyl345/DataJejak/actions)
+I combined national and state price indices with weekly fuel prices from **three datasets**.
 
-## Toolkit
+<details>
+<summary><strong>What stays online when the fuel price feed fails?</strong></summary>
 
-<p align="center">
-  <a href="https://qieyl345.github.io/qieyl345/#toolkit"><img width="334" src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,html,css,firebase,sqlite,git,githubactions,windows&amp;theme=dark&amp;perline=6" alt="Python, JavaScript, TypeScript, React, Next.js, HTML, CSS, Firebase, SQLite, Git, GitHub Actions and Windows"></a>
-</p>
+The two consumer price indices still load independently. If a saved fuel price exists, I label it as cached so people can tell it may be out of date. [All 13 tests passed](https://github.com/qieyl345/MyCost-Tracker/actions/runs/45282136038/job/138069042659) in the linked build.
 
-## IT experience
+[Source](https://github.com/qieyl345/MyCost-Tracker) · [Preview](https://github.com/qieyl345/MyCost-Tracker/blob/main/docs/screenshots/dashboard.png) · [Try an outage ↗](https://qieyl345.github.io/qieyl345/#mycost)
+
+</details>
+
+<p><a href="https://github.com/qieyl345/aethergrid-logistics-os"><picture>
+  <source media="(max-width: 640px)" srcset="./profile/grid-mobile.svg">
+  <img width="100%" src="./profile/grid.svg" alt="AetherGrid Logistics OS · JavaScript, HTML and CSS · Open the repository">
+</picture></a></p>
+
+My [live dashboard](https://qieyl345.github.io/aethergrid-logistics-os/) combines **524 simulated shipments**, CSV exports and weather for 10 hubs.
+
+<details>
+<summary><strong>Was it really 0°C, or was the reading missing?</strong></summary>
+
+I added route filters and a weather panel. The panel used to turn an empty reading into zero. I now validate each value before formatting it. A real zero stays at 0°C and a missing reading shows as unavailable. One Open-Meteo request covers all 10 hubs.
+
+[Source](https://github.com/qieyl345/aethergrid-logistics-os) · [Validation fix](https://github.com/qieyl345/aethergrid-logistics-os/commit/8f65a9036f7ffe660c9936aeb1b369bdbe08be01) · [Compare readings ↗](https://qieyl345.github.io/qieyl345/#aethergrid)
+
+</details>
+
+<p><a href="https://github.com/qieyl345/DataJejak"><picture>
+  <source media="(max-width: 640px)" srcset="./profile/data-mobile.svg">
+  <img width="100%" src="./profile/data.svg" alt="DataJejak · Open data revisions · Python, SQLite and Next.js · Open the repository">
+</picture></a></p>
+
+I track revisions to trade, labour and industrial production across **three OpenDOSM datasets**.
+
+<details>
+<summary><strong>How can two releases disagree about the same month?</strong></summary>
+
+Statistical releases can revise earlier figures. I validate dates, fields, duplicate keys and values before saving each new snapshot. If a sample index changes from 105.2 to 105.6, DataJejak shows the revision as +0.4.
+
+[Source](https://github.com/qieyl345/DataJejak) · [Collection history](https://github.com/qieyl345/DataJejak/actions) · [See an example ↗](https://qieyl345.github.io/qieyl345/#datajejak)
+
+</details>
+
+## Experience
+
+<a href="https://qieyl345.github.io/qieyl345/#journey"><img width="100%" src="./profile/journey.svg" alt="My path from UiTM to the book marketplace, IT support, Malaysian data projects and OmniAI. Grow the tree on GitHub Pages."></a>
 
 **IT intern, Lembaga Air Perak** · Ipoh, Malaysia · March to July 2026
 
@@ -89,38 +124,67 @@ What changed between two releases of the same Malaysian statistics? DataJejak va
 **Education** · Bachelor of Computer Science (Honours), Universiti Teknologi MARA · CGPA 3.50/4.00
 
 <details>
-<summary>Team projects and how I use AI tools</summary>
+<summary><strong>Team VECNA · Documentation Lead</strong></summary>
 
-I served as **Documentation Lead** for [Team VECNA](https://github.com/Bukhhh/uitm-devops-challenge_VECNA) in the Mobile SecOps Challenge, maintaining the deployment links and setup instructions.
+For the Mobile SecOps Challenge, I maintained the [team’s setup instructions and deployment links](https://github.com/Bukhhh/uitm-devops-challenge_VECNA). My contribution focused on helping someone else run the project.
 
-I use AI coding tools in my projects, including Codex for OmniAI and Copilot for MyCost Tracker and AetherGrid.
+</details>
+
+[Grow the tree through five milestones ↗](https://qieyl345.github.io/qieyl345/#journey) · [Request my résumé](mailto:aqilimrannorhidzam@gmail.com?subject=Resume%20request)
+
+## Skills
+
+| Area | What I use |
+| :--- | :--- |
+| <img src="./profile/skill-code.svg" width="21" alt=""> **Languages** | Python, JavaScript, TypeScript, SQL |
+| <img src="./profile/skill-window.svg" width="21" alt=""> **Interfaces** | React, Next.js, Streamlit, HTML, CSS |
+| <img src="./profile/skill-data.svg" width="21" alt=""> **Data** | Firebase, SQLite, REST APIs, Chart.js, Recharts |
+| <img src="./profile/skill-bulb.svg" width="21" alt=""> **Testing** | Vitest, Node.js tests, Git, GitHub Actions |
+| <img src="./profile/skill-support.svg" width="21" alt=""> **IT support** | Windows, workstation migration, account audits, technical guides |
+
+<details>
+<summary><strong>From vibe coding to tested changes · Codex and Copilot</strong></summary>
+
+I prototype with AI, review the changes and try to break the result. I use Codex on OmniAI and worked with Copilot on MyCost and AetherGrid. For the weather panel, I checked how the display handled both an empty reading and a real zero.
+
+</details>
+
+**Learning now** · How OmniAI can choose a suitable model and recover from a failed request.<br>
+**Next experiment** · Can a review survive a restart and still spot a change to the file?
+
+## Activity
+
+<a href="https://github.com/qieyl345?tab=repositories"><img width="100%" src="./profile/activity.svg" alt="GitHub contributions over the last 28 complete days, with active days and daily peak. Browse my repositories."></a>
+
+<details>
+<summary><strong>View my streak and animated contribution calendar</strong></summary>
+
+<p align="center"><img src="./profile/streak.svg" alt="Total contributions, current streak and longest streak" width="495"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/contributions-dark.svg">
+  <img alt="Animated GitHub contribution grid" src="./profile/contributions-light.svg" width="100%">
+</picture>
 
 </details>
 
 ## After hours
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy_s.gif">
-  <img align="right" width="110" alt="A black cat typing at a laptop" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif">
-</picture>
-
-> “I’ll just fix this one bug.”<br>
-> *Three hours later, the night shift arrives.*
-
-[Pet the cat ♡](https://qieyl345.github.io/qieyl345/#after-hours)
-
-<br clear="right">
-
 <details>
-<summary>My GitHub streak</summary>
+<summary><strong>“I’ll just fix one bug.”</strong> &nbsp; Meet the night shift</summary>
 
-![GitHub contribution streak](./profile/streak.svg)
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/XIqCQx02E1U9W/giphy_s.gif"><img width="146" alt="Kermit typing furiously" src="https://media.giphy.com/media/XIqCQx02E1U9W/giphy.gif"></picture>
+  &nbsp;
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy_s.gif"><img width="82" alt="A cat typing at a laptop" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif"></picture>
+</p>
 
+<p align="center">Me, five minutes into debugging. &nbsp; My replacement, three hours later.<br>
+  <a href="https://qieyl345.github.io/qieyl345/#after-hours">Pet the cat ♡</a>
+</p>
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qieyl345/qieyl345/output/github-snake-dark.svg">
-  <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/qieyl345/qieyl345/output/github-snake.svg" width="100%">
-</picture>
-
-<p align="center"><a href="https://qieyl345.github.io/qieyl345/#contact">Get in touch ↗</a> &nbsp; · &nbsp; <a href="https://github.com/qieyl345/qieyl345/tree/gh-pages">Portfolio source</a></p>
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy_s.gif"><img width="64" alt="A small black cat at a laptop" src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif"></picture><br>
+  <strong>Let’s talk about software or IT support.</strong><br>
+  <a href="mailto:aqilimrannorhidzam@gmail.com">Email me</a> · <a href="https://www.linkedin.com/in/aqil-imran-bin-norhidzam-05b010280/">LinkedIn</a> · <a href="https://qieyl345.github.io/qieyl345/">Interactive portfolio</a> · <a href="#start">Back to top ↑</a>
+</p>
