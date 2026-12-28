@@ -8,7 +8,17 @@ Computer Science graduate from UiTM, based in Ipoh, Malaysia. I build developer 
 
 **A Windows coding assistant for solo developers** · Python, Streamlit, SQLite and Git · Private, in development
 
-I’m building OmniAI to plan code changes, review diffs and choose which edits to apply. If I change a file while the assistant is working, review mode detects the newer version and blocks the outdated edit. After an interruption, I can check what changed before retrying the task.
+I’m building OmniAI to plan code changes, review diffs and choose which edits to apply.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/XIqCQx02E1U9W/giphy_s.gif">
+  <img align="right" width="136" alt="Kermit typing furiously" src="https://media.giphy.com/media/XIqCQx02E1U9W/giphy.gif">
+</picture>
+
+> “OmniAI, update this file for me.”<br>
+> *Me two seconds later, editing the same file.*
+
+In review mode, OmniAI checks the file again before saving. If I’ve already changed it, OmniAI blocks the outdated edit. After an interruption, I can check what changed before retrying the task.
 
 ![OmniAI Phase 1 offline results. Scenarios passed rose from 11 to 20 out of 20, acceptance checks from 98 to 110 out of 110, and all 241 automated tests passed.](./profile/omniai-evaluation.svg)
 
