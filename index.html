@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Aqil Imran, a Computer Science graduate in Ipoh, Malaysia. Explore OmniAI, a UiTM book marketplace and interactive data projects through working examples.">
+  <meta property="og:title" content="Aqil Imran · Projects and experience">
+  <meta property="og:description" content="Code, data and a flowering tree in Ipoh. Explore five projects through interactive examples.">
+  <meta property="og:image" content="https://qieyl345.github.io/qieyl345/ipoh.png">
+  <title>Aqil Imran · Projects and experience</title>
+  <link rel="icon" type="image/svg+xml" href="flower.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="landscape.js"></script>
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+  <svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M6 5h3v14H6zm9 0h3v14h-3z"/></symbol>
+    <symbol id="redo" viewBox="0 0 24 24"><path d="M3 4v7h7M3 11a9 9 0 1 1 2 7"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="leaf" viewBox="0 0 24 24"><path d="M12 21v-7M12 16C4 16 3 10 3 8c6 0 9 4 9 8zm0-3C12 6 15 3 22 3c0 7-4 10-10 10Z"/></symbol>
+    <symbol id="city" viewBox="0 0 24 24"><path d="M2 21h20M4 21V9h6v12m0-16 7-2v18m0-10h3v10M7 12v1m0 3v1m6-9v1m0 3v1m0 3v1"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="m10 3 2.4 7.6L20 13l-7.6 2.4L10 23l-2.4-7.6L0 13l7.6-2.4ZM20 2v6m-3-3h6"/></symbol>
+    <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9 0h8"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1Zm9 1v14"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 4v16h18M7 15l5-7 4 3 5-7"/></symbol>
+    <symbol id="box" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5Zm0 0 9 5 9-5m-9 5v10M8 4l9 5"/></symbol>
+    <symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top" aria-label="Aqil Imran, back to top"><img width="32" height="32" alt="" src="flower.svg">Aqil Imran<span>.</span></a>
+      <nav id="nav" aria-label="Page sections">
+        <a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#toolkit">Toolkit</a><a href="#after-hours">After hours</a><a href="#contact">Contact</a>
+      </nav>
+      <button id="motion" class="quiet" type="button" aria-label="Pause motion"><svg aria-hidden="true"><use href="#pause"/></svg><span>Pause motion</span></button>
+      <button type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+    <div id="progress"></div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="Introduction">
+      <div class="view"><canvas id="hills" width="384" height="156" role="img" aria-label="Pixel art of a train crossing Ipoh at dusk beside a flowering tree"></canvas></div>
+      <div class="wrap intro">
+        <p class="location"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>Ipoh, Perak · Malaysia</p>
+        <h1>Aqil Imran<span>.</span></h1>
+        <p class="typing"><svg aria-hidden="true"><use href="#terminal"/></svg><span id="typed">Building OmniAI</span><i></i></p>
+        <p class="bio">I build developer tools and web apps. I’m a UiTM Computer Science graduate looking for junior software development or IT support roles.</p>
+        <div class="actions">
+          <a class="primary" href="#projects">Explore projects<svg aria-hidden="true"><use href="#down"/></svg></a>
+          <a class="secondary" href="https://github.com/qieyl345">GitHub<svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </div>
+      <div class="scene" role="group" aria-label="Choose a landscape">
+        <button type="button" data-scene="city" aria-pressed="false"><svg aria-hidden="true"><use href="#city"/></svg>Ipoh</button>
+        <button type="button" data-scene="garden" aria-pressed="false"><svg aria-hidden="true"><use href="#leaf"/></svg>Tree</button>
+        <button type="button" data-scene="both" aria-pressed="true"><svg aria-hidden="true"><use href="#spark"/></svg>Both</button>
+      </div>
+    </section>
+    <noscript><p class="wrap">JavaScript is off. Read my <a href="https://github.com/qieyl345">project summaries, evidence and repositories on GitHub</a>. The controls here need JavaScript.</p></noscript>
+    <section class="wrap block" id="projects">
+      <div class="eyebrow">01 / Projects</div>
+      <h2>See what I built<span>.</span></h2>
+      <div class="showcase">
+        <div class="tabs" aria-label="Select a project" role="group">
+          <button type="button" data-project="omniai" aria-pressed="true"><svg aria-hidden="true"><use href="#terminal"/></svg>OmniAI</button>
+          <button type="button" data-project="marketplace" aria-pressed="false"><svg aria-hidden="true"><use href="#book"/></svg>Marketplace</button>
+          <button type="button" data-project="mycost" aria-pressed="false"><svg aria-hidden="true"><use href="#chart"/></svg>MyCost</button>
+          <button type="button" data-project="aethergrid" aria-pressed="false"><svg aria-hidden="true"><use href="#box"/></svg>AetherGrid</button>
+          <button type="button" data-project="datajejak" aria-pressed="false"><svg aria-hidden="true"><use href="#database"/></svg>DataJejak</button>
+        </div>
+        <div class="feature">
+          <div class="story">
+            <div class="label" id="tag">OmniAI / Windows coding assistant</div>
+            <h3 id="headline">We edited the same file.</h3>
+            <p id="copy">I saved a change while OmniAI was working. Review mode caught the conflict and kept my version.</p>
+            <ul class="tags" id="stack"></ul>
+            <div id="project-links" class="links"></div>
+          </div>
+          <div class="demo" aria-label="Project simulation">
+            <div class="file"><i></i><i></i><i></i><span id="file">theme.py</span><b>Example</b></div>
+            <div class="output" aria-live="polite" aria-atomic="true">
+              <div class="row"><span>My file</span><strong>night</strong></div>
+              <div class="row"><span>OmniAI proposes</span><strong>auto</strong></div>
+              <div class="row verdict"><span>Outdated edit</span><strong>Blocked</strong></div>
+            </div>
+            <div class="playback">
+              <div role="group" id="steps" aria-label="Example stages"><button aria-label="Start" type="button">1</button><button aria-label="Change" type="button">2</button><button aria-label="Result" type="button">3</button></div>
+              <button class="replay" type="button"><svg aria-hidden="true"><use href="#redo"/></svg><span>Replay review</span></button>
+            </div>
+          </div>
+        </div>
+        <div id="metrics"></div>
+        <details id="more">
+          <summary>How I built and checked it</summary>
+          <p id="technical"></p>
+        </details>
+      </div>
+      <p class="note">These are interactive examples with sample inputs. The project notes and links explain the actual implementation and test results.</p>
+    </section>
+    <section id="journey" class="block band">
+      <div class="wrap">
+        <div class="eyebrow">02 / Journey</div>
+        <h2>From first projects to today<span>.</span></h2>
+        <div class="journey">
+          <div class="garden">
+            <canvas id="tree" width="200" height="156" role="img" aria-label="A tree growing from a sapling into pink flowers"></canvas>
+            <div class="growth">
+              <div><label for="grow">Tree growth</label><span id="stage">1 / 5</span></div>
+              <input id="grow" aria-label="Tree growth stage" type="range" min="1" max="5" step="1" value="1">
+              <button type="button" class="petals"><svg aria-hidden="true"><use href="#spark"/></svg><span>Make it bloom</span></button>
+            </div>
+          </div>
+          <ol class="timeline">
+            <li><p class="label">01 / UiTM</p><h3>Learning to build</h3><p>At Universiti Teknologi MARA, I studied Computer Science and earned my honours degree with a CGPA of 3.50/4.00.</p></li>
+            <li><p class="label">02 / Final-year project</p><h3>A campus book exchange</h3><p>I built a way to find textbooks by subject code, negotiate prices in real time and track returns under a seven-day warranty.</p><a href="#marketplace">Explore the marketplace ↗</a></li>
+            <li><p class="label">03 / March – July 2026</p><h3>IT intern at Lembaga Air Perak</h3><p>I helped migrate 23 workstations across two branches without data loss. I also audited 578 email accounts, identified 26 discrepancies and wrote six technical manuals.</p></li>
+            <li><p class="label">04 / Malaysian data</p><h3>Working with changing numbers</h3><p>MyCost shows where a cached price came from. DataJejak takes that question further by tracking what changed when official figures were revised.</p><a href="#datajejak">Compare snapshots ↗</a></li>
+            <li><p class="label">05 / In development</p><h3>Building OmniAI</h3><p>I’m working on a Windows coding assistant for solo developers. The part I care about most is being able to see what changed and decide what to keep.</p><a href="#omniai">Try the review example ↗</a></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="toolkit">
+      <div class="eyebrow">03 / Toolkit</div>
+      <h2>Tools I use<span>.</span></h2>
+      <div class="tools">
+        <article><svg aria-hidden="true"><use href="#terminal"/></svg><h3>Developer tools</h3><p>Python · SQLite · Streamlit · Git</p><a href="#omniai">OmniAI ↗</a></article>
+        <article><svg aria-hidden="true"><use href="#chart"/></svg><h3>Web and dashboards</h3><p>JavaScript · TypeScript · React · Next.js · Chart.js · Recharts</p><a href="#mycost">MyCost Tracker ↗</a></article>
+        <article><svg aria-hidden="true"><use href="#database"/></svg><h3>Data and testing</h3><p>Firebase · SQL · REST APIs · Vitest · Node.js tests · GitHub Actions</p><a href="#marketplace">Marketplace ↗</a></article>
+        <article><svg aria-hidden="true"><use href="#book"/></svg><h3>IT and documentation</h3><p>Windows · Workstation migration · Account audits · Technical manuals</p><a href="https://github.com/Bukhhh/uitm-devops-challenge_VECNA">Team VECNA docs ↗</a></article>
+      </div>
+      <p class="note">I was Documentation Lead for Team VECNA. My work covered setup instructions and deployment links. I also use AI coding tools, including Codex for OmniAI and Copilot for MyCost and AetherGrid.</p>
+    </section>
+    <section class="wrap block" id="after-hours">
+      <div class="eyebrow">04 / After hours</div>
+      <h2>One last change<span>.</span></h2>
+      <div class="memes">
+        <figure><div class="reaction"><img loading="lazy" referrerpolicy="no-referrer" src="https://media.giphy.com/media/XIqCQx02E1U9W/giphy_s.gif" alt="Kermit typing furiously" width="300" height="190"></div><figcaption><h3>“OmniAI, update this file for me.”</h3><p>Me two seconds later, editing the same file.</p><a href="#omniai">See who wins ↗</a></figcaption></figure>
+        <figure><div class="reaction"><img loading="lazy" referrerpolicy="no-referrer" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy_s.gif" alt="A cat typing at a laptop" width="300" height="190"></div><figcaption><h3>“I’ll just fix this one bug.”</h3><p id="cat-message" aria-live="polite">Three hours later, the night shift arrives.</p><button class="text-button" id="cat" type="button">Pet the cat ♡</button></figcaption></figure>
+      </div>
+      <p class="credits">GIFs on GIPHY · <a href="https://giphy.com/gifs/XIqCQx02E1U9W">Kermit</a> · <a href="https://giphy.com/gifs/JIX9t2j0ZTN9S">Typing cat</a></p>
+    </section>
+    <section class="block band" id="contact">
+      <div class="wrap">
+        <div class="eyebrow">05 / Contact</div>
+        <h2>Let’s talk<span>.</span></h2>
+        <p>I’m based in Ipoh, Malaysia, and open to junior software development and IT support opportunities.</p>
+        <div class="actions">
+          <a class="primary" href="mailto:aqilimrannorhidzam@gmail.com">Email me <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a class="secondary" href="https://www.linkedin.com/in/aqil-imran-bin-norhidzam-05b010280/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a class="secondary" href="https://github.com/qieyl345">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Aqil Imran Bin Norhidzam</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
