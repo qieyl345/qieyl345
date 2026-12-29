@@ -1,4 +1,4 @@
-<p><a name="start"></a><a href="#projects"><picture>
+<p><a href="#user-content-projects"><picture>
   <source media="(max-width: 640px)" srcset="./profile/perak-mobile.svg">
   <img width="100%" src="./profile/perak-in-bloom.svg" alt="Aqil Imran · Malaysia · Building OmniAI. Jump to projects.">
 </picture></a></p>
@@ -11,14 +11,14 @@
 
 <p align="center">
   <a href="mailto:aqilimrannorhidzam@gmail.com"><img src="./profile/email.svg" width="110" alt="Email Aqil"></a>&nbsp;<a href="https://www.linkedin.com/in/aqil-imran-bin-norhidzam-05b010280/"><img src="./profile/linkedin.svg" width="110" alt="LinkedIn"></a>
-  <a href="#experience"><img src="./profile/resume.svg" width="110" alt="Read my résumé on this profile"></a>&nbsp;<a href="https://qieyl345.github.io/qieyl345/#projects"><img src="./profile/demos.svg" width="110" alt="Try all five interactive project demos"></a>
+  <a href="#user-content-experience"><img src="./profile/resume.svg" width="110" alt="Read my résumé on this profile"></a>&nbsp;<a href="https://qieyl345.github.io/qieyl345/#projects"><img src="./profile/demos.svg" width="110" alt="Try all five interactive project demos"></a>
 </p>
 
 <p align="center">
-  <a href="#projects">Projects</a> ·
-  <a href="#skills">Skills</a> ·
-  <a href="#activity">Stats</a> ·
-  <a href="#after-hours">Extras</a>
+  <a href="#user-content-projects">Projects</a> ·
+  <a href="#user-content-skills">Skills</a> ·
+  <a href="#user-content-activity">Stats</a> ·
+  <a href="#user-content-after-hours">Extras</a>
 </p>
 
 ## Projects
@@ -179,5 +179,5 @@ I prototype with AI, review the changes and try to break the result. I use Codex
 <p align="center">
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy_s.gif"><img width="64" alt="A small black cat at a laptop" src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif"></picture><br>
   <strong>Let’s talk about software or IT support.</strong><br>
-  <a href="mailto:aqilimrannorhidzam@gmail.com">Email me</a> · <a href="https://www.linkedin.com/in/aqil-imran-bin-norhidzam-05b010280/">LinkedIn</a> · <a href="https://qieyl345.github.io/qieyl345/">Interactive portfolio</a> · <a href="#start">Back to top ↑</a>
+  <a href="mailto:aqilimrannorhidzam@gmail.com">Email me</a> · <a href="https://www.linkedin.com/in/aqil-imran-bin-norhidzam-05b010280/">LinkedIn</a> · <a href="https://qieyl345.github.io/qieyl345/">Interactive portfolio</a> · <a href="#top">Back to top ↑</a>
 </p>
