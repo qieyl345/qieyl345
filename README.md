@@ -123,13 +123,6 @@ Statistical releases can revise earlier figures. I validate dates, fields, dupli
 
 **Education** · Bachelor of Computer Science (Honours), Universiti Teknologi MARA · CGPA 3.50/4.00
 
-<details>
-<summary><strong>Team VECNA · Documentation Lead</strong></summary>
-
-For the Mobile SecOps Challenge, I maintained the [team’s setup instructions and deployment links](https://github.com/Bukhhh/uitm-devops-challenge_VECNA). My contribution focused on helping someone else run the project.
-
-</details>
-
 [Grow the tree through five milestones ↗](https://qieyl345.github.io/qieyl345/#journey) · [Request my résumé](mailto:aqilimrannorhidzam@gmail.com?subject=Resume%20request)
 
 ## Skills
