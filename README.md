@@ -1,6 +1,6 @@
 <p><a name="start"></a><a href="#projects"><picture>
-  <source media="(max-width: 640px)" srcset="./profile/ipoh-mobile.svg">
-  <img width="100%" src="./profile/ipoh-in-bloom.svg" alt="Aqil Imran · Ipoh, Malaysia · Building OmniAI. Jump to projects.">
+  <source media="(max-width: 640px)" srcset="./profile/perak-mobile.svg">
+  <img width="100%" src="./profile/perak-in-bloom.svg" alt="Aqil Imran · Malaysia · Building OmniAI. Jump to projects.">
 </picture></a></p>
 
 <p align="center">
