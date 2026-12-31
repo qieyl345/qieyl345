@@ -1,6 +1,6 @@
 <p><a href="#user-content-projects"><picture>
   <source media="(max-width: 640px)" srcset="./profile/perak-mobile.svg">
-  <img width="100%" src="./profile/perak-in-bloom.svg" alt="Aqil Imran · Malaysia · Building OmniAI. Jump to projects.">
+  <img width="100%" src="./profile/perak-in-bloom.svg" alt="Aqil Imran · Malaysia · Looking for IT job hiring. Jump to projects.">
 </picture></a></p>
 
 <p align="center">
